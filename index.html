@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Think Like Franklin</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background: radial-gradient(circle at top,#1a2a3a,#0f1720);
+    color:white;
+}
+
+/* Container */
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    font-size:52px;
+    color:#FFD700;
+    margin-bottom:10px;
+    animation:fadeIn 1.5s ease;
+}
+
+.subtitle{
+    font-size:20px;
+    opacity:0.85;
+}
+
+/* Glass Cards */
+.card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:20px;
+    margin-top:15px;
+    border-radius:15px;
+    backdrop-filter: blur(8px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.02);
+}
+
+/* Grid */
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    margin-top:30px;
+}
+
+/* Reviews */
+.review{
+    margin-top:10px;
+    padding:15px;
+    background:rgba(0,0,0,0.3);
+    border-radius:12px;
+}
+
+/* Price */
+.price{
+    text-align:center;
+    font-size:38px;
+    color:#00FFD1;
+    margin-top:25px;
+}
+
+/* Button */
+.btn{
+    display:block;
+    width:fit-content;
+    margin:30px auto;
+    padding:18px 60px;
+    font-size:22px;
+    background:linear-gradient(45deg,#ff416c,#ff4b2b);
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    animation:pulse 1.6s infinite;
+}
+
+/* Animations */
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.06);}
+    100%{transform:scale(1);}
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(-10px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HERO -->
+<div class="hero">
+<h1>Think Like Franklin ⚡</h1>
+<div class="subtitle">
+A simple mindset system for clarity, discipline, and better decisions
+</div>
+</div>
+
+<!-- CONTENT GRID -->
+<div class="grid">
+
+<div class="card">
+✔ Mental discipline framework
+</div>
+
+<div class="card">
+✔ Smarter decision-making system
+</div>
+
+<div class="card">
+✔ Focus improvement methods
+</div>
+
+<div class="card">
+✔ Practical thinking models
+</div>
+
+</div>
+
+<!-- PRICE -->
+<div class="price">
+$1.5
+</div>
+
+<!-- CTA -->
+<a class="btn" href="https://payhip.com/buy?link=IR3WX">
+Get Instant Access 🚀
+</a>
+
+<!-- REVIEWS -->
+<div class="card">
+<h3>What People Say</h3>
+
+<div class="review">
+⭐⭐⭐⭐⭐ James Carter  
+“Clean, simple, and surprisingly powerful.”
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐ Emily Johnson  
+“I liked how structured and easy it is.”
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐ Michael Brown  
+“Helped me rethink how I approach problems.”
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐ Sophia Williams  
+“Worth it just for the clarity it gives.”
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
